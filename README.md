@@ -102,31 +102,38 @@ POST-запит:
 
 1. **Запуск HTTP-сервера** — сервер запущено на порту `8080`.
 
-*[Вставте скриншот запуску HTTP-сервера]*
+<img width="446" height="102" alt="image" src="https://github.com/user-attachments/assets/41ca433c-1b7f-485c-bb6d-a88a91589dfe" />
+
 
 2. **Створення пристрою (POST)** — створено пристрій `Main Router` з автоматично згенерованим ID.
 
-*[Вставте скриншот POST-запиту створення пристрою]*
+<img width="1174" height="147" alt="image" src="https://github.com/user-attachments/assets/03ae0a4d-d9ab-47cb-b4cf-22fde8b7b765" />
+
 
 3. **Отримання пристроїв (GET)** — отримано список пристроїв із репозиторію.
 
-*[Вставте скриншот GET-запиту списку пристроїв]*
+<img width="1101" height="139" alt="image" src="https://github.com/user-attachments/assets/c4e2d9b6-556f-4e54-b09e-2af43f29f7fc" />
+
 
 4. **Оновлення пристрою (PUT)** — змінено назву, IP-адресу та статус пристрою.
 
-*[Вставте скриншот PUT-запиту оновлення пристрою]*
+<img width="1178" height="168" alt="image" src="https://github.com/user-attachments/assets/0d5f0c57-c62f-4fd0-ad59-d7be9f52a0a6" />
+
 
 5. **Видалення пристрою (DELETE)** — пристрій успішно видалено, сервер повернув статус `204 No Content`.
 
-*[Вставте скриншот DELETE-запиту видалення пристрою]*
+<img width="753" height="101" alt="image" src="https://github.com/user-attachments/assets/ff2dc377-55ba-413f-bab7-a5b1c31add41" />
+
 
 6. **Перевірка відсутнього пристрою** — після видалення GET-запит повернув `404 Not Found`.
 
-*[Вставте скриншот GET-запиту для неіснуючого пристрою (404 Not Found)]*
+<img width="680" height="150" alt="image" src="https://github.com/user-attachments/assets/3a3fa623-608a-40d5-9ae4-0f0786f87174" />
+
 
 7. **Журналювання запитів** — у консолі сервера зафіксовано HTTP-методи, шляхи, тривалість запитів та адреси клієнтів.
 
-*[Вставте скриншот логів запитів у консолі сервера]*
+<img width="582" height="206" alt="image" src="https://github.com/user-attachments/assets/96294563-598f-4ab8-b9fb-185757822640" />
+
 
 ## Висновок
 
